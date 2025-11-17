@@ -1,3 +1,5 @@
+echo "/storage/framework/views/" >> .gitignore
+
 /.phpunit.cache
 /node_modules
 /public/build
@@ -21,3 +23,5 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+
+
